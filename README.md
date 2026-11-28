@@ -1,5 +1,7 @@
 # Proofs and machine-checked verification for the OEIS triangle T(n,m)
 
+[![DOI](https://zenodo.org/badge/github/1475633851.svg)](https://doi.org/10.5281/zenodo.24629954)
+
 Triangle read by rows: **T(n,m)** is the number of n-bit primes p of the form 2^i ± 2^j + 1 with i > j ≥ 2 such that p ≡ 1 (mod 2^m), for n ≥ 3 and 2 ≤ m ≤ n−1.
 Column m = 2 is [A401981](https://oeis.org/A401981).
 
