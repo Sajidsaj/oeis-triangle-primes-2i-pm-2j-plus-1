@@ -1,0 +1,5 @@
+BabyBear: p = 2013265921 is prime (ECPP verified), p = 2^31 - 2^27 + 1, n = 31 bits, v2(p-1) = 27 -> cell T(31, m) counts it for m <= 27; primitive 2^27-th root of unity: 1227303670
+KoalaBear: p = 2130706433 is prime (ECPP verified), p = 2^31 - 2^24 + 1, n = 31 bits, v2(p-1) = 24 -> cell T(31, m) counts it for m <= 24; primitive 2^24-th root of unity: 1791270792
+Goldilocks: p = 18446744069414584321 is prime (ECPP verified), p = 2^64 - 2^32 + 1, n = 64 bits, v2(p-1) = 32 -> cell T(64, m) counts it for m <= 32; primitive 2^32-th root of unity: 1753635133440165772
+Goldilocks: all 33 TWO_ADIC_GENERATORS constants of the Plonky3 source are primitive 2^k-th roots of unity (k = 0..32); no primitive 2^33-th root exists because v2(p-1) = 32.
+OK

@@ -1,0 +1,33 @@
+IN   Fermat F1 = 5                                  n= 3  2^3 - 2^2 + 1   cell T(3,m), m <= 2   (ECPP verified)
+IN   Fermat F2 = 17                                 n= 5  2^5 - 2^4 + 1   cell T(5,m), m <= 4   (ECPP verified)
+IN   Fermat F3 = 257                                n= 9  2^9 - 2^8 + 1   cell T(9,m), m <= 8   (ECPP verified)
+IN   Fermat F4 = 65537 (RSA public exponent)        n=17  2^17 - 2^16 + 1   cell T(17,m), m <= 16   (ECPP verified)
+IN   Adler-32 modulus 65521 (largest prime < 2^16)  n=16  2^16 - 2^4 + 1   cell T(16,m), m <= 4   (ECPP verified)
+IN   NIST P-224 (SP 800-186): p = 2^224 - 2^96 + 1  n=224  2^224 - 2^96 + 1   cell T(224,m), m <= 96   (ECPP verified)
+IN   Falcon / FN-DSA, NewHope: q = 12289            n=14  2^13 + 2^12 + 1   cell T(14,m), m <= 12   (ECPP verified)
+IN   ML-DSA / Dilithium (FIPS 204): q = 8380417     n=23  2^23 - 2^13 + 1   cell T(23,m), m <= 13   (ECPP verified)
+IN   NTT prime 786433 = 3*2^18+1                    n=20  2^19 + 2^18 + 1   cell T(20,m), m <= 18   (ECPP verified)
+IN   NTT prime 7340033 = 7*2^20+1                   n=23  2^23 - 2^20 + 1   cell T(23,m), m <= 20   (ECPP verified)
+IN   NTT prime 167772161 = 5*2^25+1                 n=28  2^27 + 2^25 + 1   cell T(28,m), m <= 25   (ECPP verified)
+IN   NTT prime 469762049 = 7*2^26+1                 n=29  2^29 - 2^26 + 1   cell T(29,m), m <= 26   (ECPP verified)
+IN   NTT prime 2113929217 = 63*2^25+1               n=31  2^31 - 2^25 + 1   cell T(31,m), m <= 25   (ECPP verified)
+IN   NTT prime 2281701377 = 17*2^27+1               n=32  2^31 + 2^27 + 1   cell T(32,m), m <= 27   (ECPP verified)
+IN   NTT prime 3221225473 = 3*2^30+1                n=32  2^31 + 2^30 + 1   cell T(32,m), m <= 30   (ECPP verified)
+IN   BabyBear                                       n=31  2^31 - 2^27 + 1   cell T(31,m), m <= 27   (ECPP verified)
+IN   KoalaBear                                      n=31  2^31 - 2^24 + 1   cell T(31,m), m <= 24   (ECPP verified)
+IN   Goldilocks                                     n=64  2^64 - 2^32 + 1   cell T(64,m), m <= 32   (ECPP verified)
+OUT  Kyber / ML-KEM q = 3329 (3328 = 2^8*13)        odd part of p-1 is not 2^a +- 1
+OUT  998244353 (= 119*2^23+1)                       odd part of p-1 is not 2^a +- 1
+OUT  1004535809 (= 479*2^21+1)                      odd part of p-1 is not 2^a +- 1
+OUT  1811939329 (= 27*2^26+1)                       odd part of p-1 is not 2^a +- 1
+OUT  Mersenne31 2^31-1                              j = v2(p-1) = 1 < 2 (p = 3 mod 4; odd part 2^30-1 does have the shape 2^a-1)
+OUT  Curve25519 2^255-19                            odd part of p-1 is not 2^a +- 1
+OUT  NIST P-192 (2^192 - 2^64 - 1)                  p = 3 (mod 4), so j = v2(p-1) = 1 < 2
+OUT  NIST P-256 (2^256 - 2^224 + 2^192 + 2^96 - 1)  p = 3 (mod 4), so j = v2(p-1) = 1 < 2
+OUT  NIST P-384 (2^384 - 2^128 - 2^96 + 2^32 - 1)   p = 3 (mod 4), so j = v2(p-1) = 1 < 2
+OUT  NIST P-521 (2^521 - 1)                         p = 3 (mod 4), so j = v2(p-1) = 1 < 2
+RSA: smallest odd e with 2^16 < e (FIPS 186-5) is 65537 = 2^16 + 1 = Fermat prime F_4 (OpenSSL default e = 65537)
+NIST P-224: p = 2^224 - 2^96 + 1 lies in row 224 (a(224) = 9); T(224,96) = 5 (b-file index 24628), T(224,97) = 4: P-224 is one of 5 primes of the family with 224 bits and j >= 96, and the only one with j = 96 exactly
+ML-DSA: zeta = 1753 has order exactly 512 mod q = 8380417 (FIPS 204, Sect. 2.5); v2(q-1) = 13, so roots of order up to 2^13 exist
+Falcon/FN-DSA: q-1 = 2^12*3; primitive 4096th root of unity 1331 (so primitive 2048th roots, as used by the FN-DSA code, exist)
+OK

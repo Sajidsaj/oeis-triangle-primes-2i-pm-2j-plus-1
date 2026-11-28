@@ -1,0 +1,13 @@
+PASS  genuine v2 row accepted
+PASS  v2 chain with altered trace rejected
+PASS  v2 chain with altered cofactor rejected
+PASS  v2 chain with altered curve a4 rejected
+PASS  v2 chain with altered point x rejected
+PASS  v2 chain with altered point y rejected
+PASS  v2 truncated chain rejected
+PASS  v2 prime replaced by small-prime shortcut rejected
+PASS  v2 composite witness 1 rejected
+PASS  v2 swapped prime/composite entries rejected
+PASS  v2 missing entry rejected
+PASS  v2 extra entry rejected
+ALL V2 NEGATIVE TESTS PASSED

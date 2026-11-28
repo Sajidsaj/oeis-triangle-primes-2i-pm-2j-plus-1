@@ -1,0 +1,7 @@
+[1] certificates: 2564 primes proved (ECPP), 155443 composite candidates refuted (Fermat) ; rows 3..400
+[2] lemmas verified on all rows: completeness, v2(p-1)=j, Proth equivalence, mod-3 parity, factorization degrees, monotone rows, T(n,n)=0, bound, difference/row-sum formulas
+[3] T(n,n-1)=1 exactly for n in [3, 5, 9, 17] ; Fermat F5..F8 composite (explicit factors) ; other n: explicit factor 2^e+1
+[4] DATA (78 terms) and b-file (79401 terms, indices 3..79403) agree with the proved triangle
+[5] all examples in the entry (T(23,13), T(31,24), T(31,27), T(31,28), T(64,32), T(5,3), T(6,3), BabyBear, KoalaBear, Goldilocks) verified
+[6] column m=2 equals the published DATA of A401981 for n = 3..88; means 3.84 (n=3 mod 6) vs 6.97 (others) for n<=400 as stated in A401981
+ALL CHECKS PASSED

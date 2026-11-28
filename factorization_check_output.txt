@@ -1,0 +1,2 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+OK: 1204 (prime, m) factorizations match the predicted degrees

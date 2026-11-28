@@ -1,0 +1,7 @@
+P-192 p = 3 mod 4, v2(p-1) = 1  -> no primitive 4th root of unity; not in family
+P-224 p = 1 mod 4, v2(p-1) = 96 = lowest exponent (unique), p-1 = 2^96(2^128-1): in family, i=224, j=96, n=224
+P-256 p = 3 mod 4, v2(p-1) = 1  -> no primitive 4th root of unity; not in family
+P-384 p = 3 mod 4, v2(p-1) = 1  -> no primitive 4th root of unity; not in family
+P-521 p = 3 mod 4, v2(p-1) = 1  -> no primitive 4th root of unity; not in family
+Curve25519: p = 5 mod 8, v2 = 2 (p-1 = 4*odd, odd cofactor not 2^a+-1);  Curve448: p = 3 mod 4
+ALL CHECKS PASSED

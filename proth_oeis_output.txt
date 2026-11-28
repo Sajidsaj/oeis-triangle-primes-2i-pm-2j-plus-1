@@ -1,0 +1,4 @@
+(1) Proth's theorem independently proves primality of 3015 of the 6057 primes in rows 3..902 (49.8%); in every row the number equals T(n, ceil(n/2)).
+(2) k with 3*2^k+1 prime, from the certified rows: [2, 5, 6, 8, 12, 18, 30, 36, 41, 66, 189, 201, 209, 276, 353, 408, 438, 534]
+    = A002253(2..19); A002253 lists k=1 as well (7 = 2^3-2^1+1 has j = 1 < 2) and then jumps to 2208 > 900.  MATCH
+OK

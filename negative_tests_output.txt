@@ -1,0 +1,38 @@
+PASS  n=80: genuine certificate accepted
+PASS  n=80: certificate with altered trace t rejected
+PASS  n=80: certificate with altered cofactor s rejected
+PASS  n=80: certificate with altered curve a4 rejected
+PASS  n=80: certificate with altered point rejected
+PASS  n=80: truncated chain rejected
+PASS  n=80: certificate used for a different number rejected
+PASS  n=80: '0' (small-prime shortcut) rejected for a >64-bit number
+PASS  n=150: genuine certificate accepted
+PASS  n=150: certificate with altered trace t rejected
+PASS  n=150: certificate with altered cofactor s rejected
+PASS  n=150: certificate with altered curve a4 rejected
+PASS  n=150: certificate with altered point rejected
+PASS  n=150: truncated chain rejected
+PASS  n=150: certificate used for a different number rejected
+PASS  n=150: '0' (small-prime shortcut) rejected for a >64-bit number
+PASS  n=250: genuine certificate accepted
+PASS  n=250: certificate with altered trace t rejected
+PASS  n=250: certificate with altered cofactor s rejected
+PASS  n=250: certificate with altered curve a4 rejected
+PASS  n=250: certificate with altered point rejected
+PASS  n=250: truncated chain rejected
+PASS  n=250: certificate used for a different number rejected
+PASS  n=250: '0' (small-prime shortcut) rejected for a >64-bit number
+PASS  n=399: genuine certificate accepted
+PASS  n=399: certificate with altered trace t rejected
+PASS  n=399: certificate with altered cofactor s rejected
+PASS  n=399: certificate with altered curve a4 rejected
+PASS  n=399: certificate with altered point rejected
+PASS  n=399: truncated chain rejected
+PASS  n=399: certificate used for a different number rejected
+PASS  n=399: '0' (small-prime shortcut) rejected for a >64-bit number
+PASS  composite 3q rejected with genuine chain of q
+PASS  composite witness b=1 rejected
+PASS  prime filed as composite (witness 2) rejected
+PASS  missing certificate detected
+PASS  composite filed as prime rejected
+ALL NEGATIVE TESTS PASSED
